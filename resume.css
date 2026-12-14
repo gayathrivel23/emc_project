@@ -1,0 +1,60 @@
+.main-layout{
+    display: flex;
+    width: 100%;
+    gap: 3px;
+    align-items: stretch;
+}
+article {
+    display: flex;
+    align-items: flex-start;
+    gap:3px;
+}
+#left-card{
+    border: 2px solid black;
+    /*background-color: rgb(54, 77, 50);*/
+}
+#right-card {
+    flex: 1;
+    min-width: 0;
+}
+#name-section{
+    background-color:  rgba(188, 185, 174, 0.886);
+    padding-left: 8px;
+}
+#photo{
+    border-radius: 50%;
+    object-fit: cover;
+    text-align: center;
+}
+#contact_details_div{
+    margin-left: 10px;
+    margin-right: 10px;
+}
+#photo_div{
+    text-align: center;
+    margin-top: 10px;
+}
+.space{
+    margin-left: 8px;
+}
+#education,#language,#tools,#skills,#second,#first,#web,#database,#roles,#lang,#interests,#connection{
+    background-color: rgba(188, 185, 174, 0.886);
+    margin-right: 8px;
+}
+#college{
+    font-size: 16px;
+}
+#year{
+    padding-right: 10px;
+    border-style: solid;
+    border-left: black;
+    border-top: none;
+    border-bottom: none;
+}
+#project,#role,#key{
+    font-size: 14px;
+   font-weight: bold;
+}
+#project-name,#role-name,#key-name{
+    font-size: 14px;
+}
